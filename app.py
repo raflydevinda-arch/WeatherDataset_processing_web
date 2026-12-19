@@ -189,6 +189,7 @@ def bench_chart(df, title, xlabel, logx=False):
     plt.close(fig)
 
 
+
 # =====================================================================
 #  SIDEBAR: data source and settings
 # =====================================================================
